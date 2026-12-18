@@ -14,7 +14,7 @@ export function Partners() {
           className="font-['Outfit'] font-extrabold text-[#111827] leading-[1.15]"
           style={{ fontSize: 'clamp(1.6rem, 3vw, 2.4rem)' }}
         >
-          Engineering with the <span className="brand-gradient-text">World&apos;s Best</span>
+          Engineering with the <span className="text-[#000000]">World's Best</span>
         </h2>
         <p className="mt-3 max-w-2xl mx-auto text-[#6B7280] font-['Inter'] text-sm sm:text-base">
           {PARTNERS_DATA.subtitle}

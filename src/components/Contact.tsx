@@ -97,11 +97,11 @@ export function Contact({ onNavigate: _onNavigate }: ContactProps) {
             {CONTACT_DATA.eyebrow}
           </span>
           <h2
-            className="font-['Outfit'] font-extrabold text-[#111827] leading-[1.12]"
+            className="font-['Outfit'] font-extrabold text-[#0A1F44] leading-[1.12]"
             style={{ fontSize: 'clamp(1.8rem, 3.5vw, 2.75rem)' }}
           >
             Contact &{' '}
-            <span className="brand-gradient-text">Careers</span>
+            <span className="electric-accent">Careers</span>
           </h2>
         </div>
 
@@ -296,7 +296,7 @@ export function Contact({ onNavigate: _onNavigate }: ContactProps) {
                     <button
                       type="submit"
                       disabled={isSending}
-                      className="relative group flex items-center justify-center gap-2 w-full py-3.5 rounded-xl text-sm font-semibold font-['Inter'] text-white overflow-hidden transition-all duration-300 hover:shadow-[0_4px_20px_rgba(46,91,255,0.4)] hover:scale-[1.01] active:scale-[0.99] cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+                      className="relative group flex items-center justify-center gap-2 w-full py-3.5 rounded-xl text-sm font-semibold font-['Inter'] text-[#FFFFFF] bg-[#0A1F44] border border-[#0A1F44] hover:bg-[#162F59] transition-all duration-300 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
                     >
                       <span className="absolute inset-0 brand-gradient-animated" />
                       <span className="relative z-10">

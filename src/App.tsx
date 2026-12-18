@@ -20,7 +20,7 @@ export default function App() {
   return (
     <>
       <Header onNavigate={handleNavigate} />
-      <main>
+      <main id="main-content">
         <Hero onNavigate={handleNavigate} />
         <Partners />
         <About />

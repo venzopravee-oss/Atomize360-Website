@@ -91,12 +91,12 @@ export function Hero({ onNavigate }: HeroProps) {
             </div>
 
             <div>
-              <h1 className="font-['Outfit'] font-extrabold leading-[1.08] tracking-tight">
-                <span className="block text-[#111827]">{HERO_DATA.headlineLines[0]}</span>
-                <span className="block brand-gradient-text">{HERO_DATA.headlineLines[1]}</span>
+              <h1 className="font-['Outfit'] font-extrabold leading-[1.08] tracking-tight text-[#0A1F44]">
+                <span className="block text-[#0A1F44]">{HERO_DATA.headlineLines[0]}</span>
+                <span className="block text-[#000000]">{HERO_DATA.headlineLines[1]}</span>
                 <span className="block">
                   <span className="text-[#111827]">{HERO_DATA.headlineLines[2]} </span>
-                  <span className="brand-gradient-text">{HERO_DATA.headlineLines[3]}</span>
+                  <span className="text-[#000000]">{HERO_DATA.headlineLines[3]}</span>
                 </span>
               </h1>
               <p
@@ -135,7 +135,7 @@ export function Hero({ onNavigate }: HeroProps) {
                 onClick={() => onNavigate('services')}
                 className="relative group flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold font-['Inter'] text-white overflow-hidden transition-all duration-300 hover:shadow-[0_6px_28px_rgba(46,91,255,0.38)] hover:scale-[1.03] active:scale-[0.98] cursor-pointer"
               >
-                <span className="absolute inset-0 brand-gradient-animated" />
+                <span className="absolute inset-0 bg-[#0A1F44]" />
                 <span className="relative z-10">{HERO_DATA.primaryCta}</span>
                 <ArrowRight
                   size={15}

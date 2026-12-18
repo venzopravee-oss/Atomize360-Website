@@ -27,11 +27,11 @@ export function Solutions() {
             {SOLUTIONS_DATA.eyebrow}
           </span>
           <h2
-            className="font-['Outfit'] font-extrabold text-[#111827] leading-[1.12]"
+            className="font-['Outfit'] font-extrabold text-[#000000] leading-[1.12]"
             style={{ fontSize: 'clamp(1.8rem, 3.5vw, 2.75rem)' }}
           >
             Engineered Products &{' '}
-            <span className="brand-gradient-text">Turnkey Systems</span>
+            <span className="text-[#000000]">Turnkey Systems</span>
           </h2>
           <p className="mt-4 text-[#6B7280] font-['Inter'] leading-relaxed text-[0.95rem]">
             {SOLUTIONS_DATA.subtitle}
@@ -52,18 +52,20 @@ export function Solutions() {
               >
                 {/* Image */}
                 <div
-                  className="relative overflow-hidden"
-                  style={{ aspectRatio: '16 / 9' }}
+                  className="relative overflow-hidden rounded-2xl"
+                  style={{ aspectRatio: '4 / 3' }}
                 >
                   <img
                     src={item.image}
                     alt={item.title}
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 object-center"
                   />
                   <div
                     className="absolute inset-0 pointer-events-none"
                     style={{
-                      background: `linear-gradient(transparent 30%, rgba(${accent.rgb}, 0.25) 80%, rgba(${accent.rgb}, 0.5) 100%)`,
+                      background: 'none',
                     }}
                   />
                   <span
@@ -87,7 +89,7 @@ export function Solutions() {
                     >
                       <DynamicIcon name={item.icon} size={17} />
                     </div>
-                    <h3 className="font-['Outfit'] font-bold text-[#111827] text-base leading-snug">
+                    <h3 className="font-['Outfit'] font-bold text-[#0A1F44] text-base leading-snug">
                       {item.title}
                     </h3>
                   </div>

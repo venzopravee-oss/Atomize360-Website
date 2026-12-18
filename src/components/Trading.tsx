@@ -19,11 +19,11 @@ export function Trading() {
             {TRADING_DATA.eyebrow}
           </span>
           <h2
-            className="font-['Outfit'] font-extrabold text-[#111827] leading-[1.12]"
+            className="font-['Outfit'] font-extrabold text-[#0A1F44] leading-[1.12]"
             style={{ fontSize: 'clamp(1.8rem, 3.5vw, 2.75rem)' }}
           >
             Products &{' '}
-            <span className="brand-gradient-text">Components</span>
+            <span className="text-[#000000]">Components</span>
           </h2>
           <p className="mt-4 text-[#6B7280] font-['Inter'] leading-relaxed text-[0.95rem]">
             {TRADING_DATA.subtitle}
@@ -44,17 +44,19 @@ export function Trading() {
                 {/* Banner Image */}
                 <div
                   className="relative overflow-hidden"
-                  style={{ aspectRatio: '16 / 7' }}
+                  style={{ aspectRatio: '3 / 2' }}
                 >
                   <img
                     src={cat.image}
                     alt={cat.title}
-                    className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full h-full object-cover object-center transition-transform duration-500 hover:scale-105"
                   />
                   <div
                     className="absolute inset-0 pointer-events-none"
                     style={{
-                      background: `linear-gradient(transparent 20%, rgba(${accent.rgb}, 0.19) 70%, rgba(${accent.rgb}, 0.376) 100%)`,
+                      background: 'none',
                     }}
                   />
                   <div
@@ -168,7 +170,7 @@ export function Trading() {
               href={`mailto:${CONTACT_INFO.salesEmail}`}
               className="relative group inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold font-['Inter'] text-white overflow-hidden transition-all duration-300 hover:shadow-[0_4px_20px_rgba(46,91,255,0.4)] hover:scale-[1.03]"
             >
-              <span className="absolute inset-0 brand-gradient-bg" />
+              <span className="absolute inset-0 bg-[#0A1F44]"></span>
               <Mail size={14} className="relative z-10" />
               <span className="relative z-10">{CONTACT_INFO.salesEmail}</span>
             </a>

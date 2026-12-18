@@ -28,10 +28,10 @@ export function Services() {
             {SERVICES_DATA.eyebrow}
           </span>
           <h2
-            className="font-['Outfit'] font-extrabold text-[#111827] leading-[1.12]"
+            className="font-['Outfit'] font-extrabold text-[#0A1F44] leading-[1.12]"
             style={{ fontSize: 'clamp(1.8rem, 3.5vw, 2.75rem)' }}
           >
-            Engineering <span className="brand-gradient-text">Services</span>
+            Engineering <span className="electric-accent">Services</span>
           </h2>
           <p className="mt-4 text-[#6B7280] font-['Inter'] leading-relaxed text-[0.95rem]">
             {SERVICES_DATA.subtitle}
@@ -106,18 +106,15 @@ export function Services() {
               style={{ borderColor: 'rgba(0, 0, 0, 0.07)' }}
             >
               {/* Banner Image */}
-              <div className="relative overflow-hidden" style={{ aspectRatio: '16 / 7' }}>
+              <div className="relative overflow-hidden" style={{ aspectRatio: '3 / 2' }}>
                 <img
                   src={active.image}
                   alt={active.title}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover transition-all duration-500"
                 />
-                <div
-                  className="absolute inset-0"
-                  style={{
-                    background: `linear-gradient(transparent 20%, rgba(${activeAccent.rgb}, 0.133) 60%, rgba(${activeAccent.rgb}, 0.333) 100%)`,
-                  }}
-                />
+                
                 <div className="absolute bottom-4 left-5 right-5">
                   <span
                     className="text-xs mb-1 block font-['JetBrains_Mono'] text-white/70"
@@ -252,7 +249,7 @@ export function Services() {
         >
           <div className="flex flex-col lg:flex-row lg:items-center gap-5">
             <div className="lg:min-w-[220px]">
-              <h3 className="font-['Outfit'] font-bold text-[#111827] text-base">
+              <h3 className="font-['Outfit'] font-bold text-[#0A1F44] text-base">
                 {SERVICES_DATA.engagementBanner.title}
               </h3>
               <p className="text-sm font-['Inter'] text-[#6B7280] mt-0.5">

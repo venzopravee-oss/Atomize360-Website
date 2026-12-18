@@ -69,7 +69,7 @@ export function Header({ onNavigate }: HeaderProps) {
             onClick={() => handleLinkClick('contact')}
             className="relative group flex items-center gap-1.5 px-5 py-2.5 rounded-xl text-sm font-semibold font-['Inter'] text-white overflow-hidden transition-all duration-300 hover:shadow-[0_4px_20px_rgba(46,91,255,0.4)] hover:scale-[1.03] active:scale-[0.98] cursor-pointer"
           >
-            <span className="absolute inset-0 brand-gradient-animated" />
+            <span className="absolute inset-0 bg-[#0A1F44]" />
             <span className="relative z-10">Get in Touch</span>
             <ArrowUpRight size={14} className="relative z-10" />
           </button>
@@ -110,7 +110,7 @@ export function Header({ onNavigate }: HeaderProps) {
               onClick={() => handleLinkClick('contact')}
               className="relative w-full flex items-center justify-center gap-1.5 py-3 rounded-xl text-sm font-semibold font-['Inter'] text-white overflow-hidden cursor-pointer"
             >
-              <span className="absolute inset-0 brand-gradient-bg" />
+              <span className="absolute inset-0 bg-[#0A1F44]" />
               <span className="relative z-10">Get in Touch</span>
               <ArrowUpRight size={14} className="relative z-10" />
             </button>
