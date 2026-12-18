@@ -158,7 +158,7 @@ export const ABOUT_DATA = {
   title: 'Deep engineering for a smarter, sustainable future',
   lead: 'Atomize360 is a UAE-based engineering and automation specialist delivering SCADA architecture, MV/LV power management, Industry 4.0, IoT, AI/ML, and field instrumentation solutions across multiple industrial domains.',
   image: '/assets/images/about-control-room.jpg',
-  imageAlt: 'Engineering control room',
+  imageAlt: 'Industrial control room with monitoring screens for engineering and automation operations',
   badgeValue: '30+',
   badgeLabel: 'Years Collective Expertise',
   missionTitle: 'Our Mission',
