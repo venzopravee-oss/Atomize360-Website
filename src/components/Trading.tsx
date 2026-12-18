@@ -168,11 +168,13 @@ export function Trading() {
             </p>
             <a
               href={`mailto:${CONTACT_INFO.salesEmail}`}
-              className="relative group inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold font-['Inter'] text-white overflow-hidden transition-all duration-300 hover:shadow-[0_4px_20px_rgba(46,91,255,0.4)] hover:scale-[1.03]"
+              className="relative group flex w-full max-w-full items-center justify-center gap-2 px-3 sm:px-5 py-3 rounded-xl text-xs sm:text-sm font-semibold font-['Inter'] text-white overflow-hidden transition-all duration-300 hover:shadow-[0_4px_20px_rgba(46,91,255,0.4)]"
             >
               <span className="absolute inset-0 bg-[#0A1F44]"></span>
-              <Mail size={14} className="relative z-10" />
-              <span className="relative z-10">{CONTACT_INFO.salesEmail}</span>
+              <Mail size={14} className="relative z-10 shrink-0" />
+              <span className="relative z-10 min-w-0 break-all">
+                {CONTACT_INFO.salesEmail}
+              </span>
             </a>
           </div>
         </div>
