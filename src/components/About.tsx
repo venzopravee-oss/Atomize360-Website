@@ -11,11 +11,11 @@ export function About() {
             {ABOUT_DATA.eyebrow}
           </span>
           <h2
-            className="font-['Outfit'] font-extrabold text-[#111827] leading-[1.12]"
+            className="font-['Outfit'] font-extrabold text-[#000000] leading-[1.12]"
             style={{ fontSize: 'clamp(1.8rem, 3.5vw, 2.75rem)' }}
           >
             Deep engineering for a{' '}
-            <span className="brand-gradient-text">smarter, sustainable future</span>
+            <span className="text-[#000000]">smarter, sustainable future</span>
           </h2>
           <p className="mt-4 text-[#6B7280] font-['Inter'] leading-relaxed text-[1rem]">
             {ABOUT_DATA.lead}
@@ -25,21 +25,17 @@ export function About() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
           {/* Left Column: Photo + Mission Card */}
           <div className="flex flex-col gap-6">
-            <div className="relative rounded-2xl overflow-hidden border border-[rgba(0,0,0,0.07)] shadow-sm">
-              <div className="aspect-video w-full overflow-hidden">
+            <div className="relative rounded-2xl overflow-hidden shadow-sm">
+              <div className="aspect-[4/3] w-full overflow-hidden">
                 <img
                   src={ABOUT_DATA.image}
                   alt={ABOUT_DATA.imageAlt}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover"
                 />
               </div>
-              <div
-                className="absolute inset-0 pointer-events-none"
-                style={{
-                  background:
-                    'linear-gradient(135deg, rgba(46, 91, 255, 0.3) 0%, rgba(0, 160, 214, 0.2) 50%, transparent 100%)',
-                }}
-              />
+              
               <div
                 className="absolute bottom-4 left-4 px-4 py-3 rounded-xl backdrop-blur-md shadow-lg"
                 style={{
@@ -66,7 +62,7 @@ export function About() {
                 background: 'rgb(248, 250, 252)',
               }}
             >
-              <h3 className="font-['Outfit'] font-bold text-[#111827] mb-2">
+              <h3 className="font-['Outfit'] font-bold text-[#000000] mb-2">
                 {ABOUT_DATA.missionTitle}
               </h3>
               <p className="text-sm font-['Inter'] text-[#6B7280] leading-relaxed mb-4">
